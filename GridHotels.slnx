@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="GridHotels.API/gridhotels.api.client/gridhotels.api.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="GridHotels.API/GridHotels.API.Server/GridHotels.API.Server.csproj" Id="94f20e8f-ad99-4054-8941-9bcff77ea1ad" />
+  <Project Path="GridHotels.BLL/GridHotels.BLL.csproj" Id="60b8f4ed-e2e6-4fa0-86be-eb76590869c2" />
+  <Project Path="GridHotels.DAL/GridHotels.DAL.csproj" Id="57ae6ca9-c719-4516-8dee-824e23c02a6b" />
+  <Project Path="GridHotels.Domain/GridHotels.Domain.csproj" Id="033ae966-0243-414e-88bc-fc44a88699b9" />
+</Solution>

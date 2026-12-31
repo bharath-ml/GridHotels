@@ -1,0 +1,6 @@
+@GridHotels.API.Server_HostAddress = http://localhost:5201
+
+GET {{GridHotels.API.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
